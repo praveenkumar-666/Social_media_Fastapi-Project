@@ -1,0 +1,11 @@
+$kind: http-request
+description: ""
+url: "{{URL}}posts?"
+method: GET
+queryParams:
+  "": null
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 1000

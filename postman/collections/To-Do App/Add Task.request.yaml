@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{URL}}tasks"
+method: POST
+body:
+  type: json
+  content: "{\"task\":\"finish the water goal\",\r
+
+    \ \"due_time\" : \"2026-11-28 20:00:00\"\r
+
+    \r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 2000

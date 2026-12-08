@@ -1,0 +1,5 @@
+name: Globals
+values:
+  - key: JWT
+    value: ''
+    enabled: true

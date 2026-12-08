@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{URL}}posts/3"
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\" : \"Diwaliii Dayy\",\r
+
+    \    \"content\": \"Happy Diwaliii\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 5000

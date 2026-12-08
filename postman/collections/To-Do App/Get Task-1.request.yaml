@@ -1,0 +1,12 @@
+$kind: http-request
+name: Get Task
+description: ""
+url: "{{URL}}tasks?search=finish"
+method: GET
+queryParams:
+  search: finish
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 3000

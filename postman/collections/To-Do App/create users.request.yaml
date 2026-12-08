@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{URL}}users"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\":\"testuser2\",\r
+
+    \    \"password\":\"password\"\r
+
+    }"
+order: 7000

@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{URL}}login"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: username
+      value: testuser
+      description: ""
+      disabled: false
+    - type: text
+      key: password
+      value: password
+      description: ""
+      disabled: false
+scripts:
+  - type: afterResponse
+    code: pm.environment.set("JWT", pm.response.json().Access_Token);
+    language: text/javascript
+order: 9000
